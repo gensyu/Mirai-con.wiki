@@ -3,7 +3,7 @@ Welcome to the Mirai-con wiki!
 メモ
 
 # dora controller.py
-役割　
+役割  
 ①センサ情報から→機体の現在の向いている方向、周りの障害物との距離を求める  
 ②目的の方向に旋回する  
 ③目的の方向に直進する  
